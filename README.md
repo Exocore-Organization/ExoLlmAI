@@ -18,6 +18,10 @@ Open source under the [MIT License](./LICENSE).
 - Single binary CLI (`exollmai`) for setup, diagnostics, and serving
 - Local-only by default: binds to `127.0.0.1`, stores data under `~/exocore/exollmai`
 
+## Languages
+
+Most used: **Rust 99.63%** · Dockerfile 0.27% · Shell 0.10%
+
 ## Quick Start (Linux)
 
 Download the latest release from the
@@ -27,7 +31,9 @@ Download the latest release from the
 
 ```bash
 # Verify the download first
-sha256sum -c SHA256SUMS
+sha256sum -c SHA256SUMS --ignore-missing
+# or check just this file
+sha256sum -c exollmai_0.1.0_amd64.deb.sha256
 
 sudo apt install ./exollmai_0.1.0_amd64.deb
 exollmai serve
@@ -36,6 +42,7 @@ exollmai serve
 ### Portable tarball
 
 ```bash
+sha256sum -c exollmai-0.1.0-x86_64-unknown-linux-gnu.tar.gz.sha256
 tar -xzf exollmai-0.1.0-x86_64-unknown-linux-gnu.tar.gz
 cd exollmai-0.1.0-x86_64-unknown-linux-gnu
 ./install.sh
