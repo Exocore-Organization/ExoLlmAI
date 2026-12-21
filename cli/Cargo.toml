@@ -1,0 +1,29 @@
+[package]
+name = "exollmapi-cli"
+version = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+publish = { workspace = true }
+default-run = "exollmai"
+
+[[bin]]
+name = "exollmai"
+path = "src/main.rs"
+
+[dependencies]
+exollmapi-core = { path = "../core" }
+exollmapi-server = { path = "../server" }
+exollmapi-desktop = { path = "../desktop" }
+clap = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+reqwest = { workspace = true }
+colored = { workspace = true }
+csv = { workspace = true }
+tabled = { workspace = true }
+
+[dev-dependencies]

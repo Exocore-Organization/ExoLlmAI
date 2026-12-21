@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ExoLlmAI
+GenericName=Local AI Gateway
+Comment=Manage your local ExoLlmAI gateway
+Exec=@EXOLLMAI_EXECUTABLE@ desktop
+Icon=io.exollmai.ExoLlmAI
+Terminal=false
+Categories=Development;Network;
+StartupNotify=true
+StartupWMClass=io.exollmai.ExoLlmAI

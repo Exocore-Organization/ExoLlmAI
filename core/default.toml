@@ -1,0 +1,54 @@
+[server]
+host = "127.0.0.1"
+port = 20087
+request_timeout_secs = 300
+body_limit_mb = 50
+
+[database]
+max_connections = 10
+busy_timeout_ms = 5000
+wal_mode = true
+foreign_keys = true
+
+[encryption]
+key_derivation_iterations = 100000
+algorithm = "AES-256-GCM"
+
+[catalog]
+sync_interval_hours = 6
+github_repo = "Exocore-Organization/ExoLlmAI"
+fallback_embedded = true
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+max_file_size_mb = 100
+max_files = 10
+
+[rate_limit]
+global_rpm = 10000
+global_rpd = 1000000
+global_tpm = 10000000
+global_tpd = 100000000
+per_key_rpm = 60
+per_key_rpd = 1000
+per_key_tpm = 50000
+per_key_tpd = 1000000
+burst_allowance = 1.5
+
+[premium]
+license_server_url = "https://license.exollmai.dev"
+check_interval_hours = 24
+
+[features]
+search = false
+decisions = false
+fusion = false
+video = false
+custom_models = false
+oidc = false
+url_tokens = false
+analytics = true
+backups = false
+compression = true

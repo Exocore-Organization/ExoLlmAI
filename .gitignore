@@ -1,0 +1,15 @@
+/target/
+/data/
+.env
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite.key
+*.db
+*.log
+.DS_Store
+node_modules/
+package.json
+package-lock.json
+shared/
+client/

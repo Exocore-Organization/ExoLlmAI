@@ -1,0 +1,38 @@
+[package]
+name = "exollmapi-core"
+version = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+publish = { workspace = true }
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+bcrypt = { workspace = true }
+hex = { workspace = true }
+base64 = { workspace = true }
+aes-gcm = { workspace = true }
+hkdf = { workspace = true }
+rand = { workspace = true }
+zeroize = { workspace = true, features = ["derive"] }
+bitflags = { workspace = true }
+time = { workspace = true }
+dashmap = { workspace = true }
+parking_lot = { workspace = true }
+config = { workspace = true }
+tokio = { workspace = true }
+url = "2.5"
+sha2 = "0.10"
+dirs = "6.0"
+reqwest = { workspace = true }
+sqlx = { workspace = true }
+argon2 = { workspace = true }
+keyring = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }
